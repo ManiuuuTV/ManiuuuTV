@@ -8,7 +8,7 @@ Amateur Java developer focused on Minecraft plugin development & basic web proje
 
 - ☕ **Hobbyist Developer:** Programuję hobbystycznie, głównie skupiając się na środowisku Minecrafta.
 - 🤖 **AI-assisted:** Efektywnie łączę własną naukę ze wsparciem sztucznej inteligencji w pisaniu kodu.
-- 📦 **Pluginy:** Twórca pluginów: *MC-Core*, *MC-Sklep*, *MC-Rynek*, *MC-Generatory*.
+- 📦 **Pluginy:** *MC-Core*, *MC-Sklep*, *MC-Rynek*, *MC-Generatory*, *MC-Lobby*, *MC-PiniataParty*.
 
 ---
 
